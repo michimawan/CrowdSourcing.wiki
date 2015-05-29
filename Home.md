@@ -16,3 +16,5 @@ Project ini merupakan project yang digunakan untuk melakukan penilaian terhadap 
 5. pastikan web server telah mengaktifkan php-curl untuk autentikasi via google
 
 6. untuk mencoba login sebagai admin, masuk ke phpmyadmin manual. Lalu ubah role sebagai admin
+
+7. server yang digunakan oleh developer dapat diunduh di [sini](http://sourceforge.net/projects/xampp/files/XAMPP%20Windows/1.8.3/)
