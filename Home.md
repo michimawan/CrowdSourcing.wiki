@@ -12,3 +12,5 @@ Project ini merupakan project yang digunakan untuk melakukan penilaian terhadap 
 /app/config/database.php
 
 5. pastikan web server telah mengaktifkan php-curl untuk autentikasi via google
+
+6. untuk mencoba login sebagai admin, masuk ke phpmyadmin manual. Lalu ubah role sebagai admin
