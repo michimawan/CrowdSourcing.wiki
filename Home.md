@@ -10,3 +10,5 @@ Project ini merupakan project yang digunakan untuk melakukan penilaian terhadap 
 
 4. setting database yang digunakan di path
 /app/config/database.php
+
+5. pastikan web server telah mengaktifkan php-curl untuk autentikasi via google
